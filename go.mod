@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	github.com/gofrs/uuid v4.4.0+incompatible
 	github.com/jarcoal/httpmock v1.4.2
-	github.com/spf13/pflag v1.0.10
+	github.com/spf13/pflag v1.1.0
 	github.com/stretchr/testify v1.12.1
 	github.com/vatesfr/xenorchestra-go-sdk v1.22.0
 	github.com/vatesfr/xenorchestra-k8s-common v0.4.0
